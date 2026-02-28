@@ -1,0 +1,3 @@
+#!/bin/bash
+
+python3 skills/should-i-commit.py

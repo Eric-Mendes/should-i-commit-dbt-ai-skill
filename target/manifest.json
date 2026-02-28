@@ -1,0 +1,29 @@
+
+{
+  "nodes": {
+    "model.my_dbt_project.stg_customers": {
+      "resource_type": "model",
+      "name": "stg_customers",
+      "path": "staging/stg_customers.sql",
+      "depends_on": {
+        "nodes": []
+      }
+    },
+    "model.my_dbt_project.stg_orders": {
+      "resource_type": "model",
+      "name": "stg_orders",
+      "path": "staging/stg_orders.sql",
+      "depends_on": {
+        "nodes": []
+      }
+    },
+    "model.my_dbt_project.fct_orders": {
+      "resource_type": "model",
+      "name": "fct_orders",
+      "path": "marts/fct_orders.sql",
+      "depends_on": {
+        "nodes": ["model.my_dbt_project.stg_orders"]
+      }
+    }
+  }
+}
